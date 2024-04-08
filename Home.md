@@ -1,4 +1,4 @@
-# Все ссылки
+# Cсылки
 
 - [Канбан доска](https://github.com/orgs/cen-vacancies/projects/1)
 - [Бэкенд](https://github.com/cen-vacancies/backend/tree/issue/13)
