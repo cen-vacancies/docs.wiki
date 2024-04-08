@@ -1,3 +1,12 @@
+# Все ссылки
+
+- [Канбан доска](https://github.com/orgs/cen-vacancies/projects/1)
+- [Бэкенд](https://github.com/cen-vacancies/backend/tree/issue/13)
+- [Фронтенд](https://github.com/cen-vacancies/frontend)
+- [Дизайн](https://www.figma.com/file/AunwBMzTLGSZZzfdFX6AUg/Web-project)
+
+# Аналитика
+
 - [Краткое описание продукта]([10]-Краткое-описание-продукта)
 - [Процесс]([4]-Процесс)
 - [Гипотезы]([4]-Гипотезы)
