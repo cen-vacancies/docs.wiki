@@ -14,8 +14,8 @@
 
 - [ТОН: вакансии](https://www.figma.com/file/AunwBMzTLGSZZzfdFX6AUg/Web-project)
 - Ссылки заказчика
-  - [Desktop](<https://www.figma.com/file/RwSX2trBOza8nKN3oYFgZ4/%D0%BF%D0%BE%D1%80%D1%82%D0%B0%D0%BB-%D0%B8%D1%82%D0%BE%D0%B3-desktop-(Copy)?type=design&node-id=0%3A1&mode=design&t=ZG7sz4Rvv6yIWMX0-1>>)
-  - [Mobile](<https://www.figma.com/file/UNvCHLrNTHKtIZM3UbPIz8/%D0%BF%D0%BE%D1%80%D1%82%D0%B0%D0%BB-%D0%B8%D1%82%D0%BE%D0%B3-mobile-(Copy)?type=design&node-id=0%3A1&mode=design&t=Hh1xVI2R1xQHlO8Q-1>)
+  - [Desktop](https://www.figma.com/file/RwSX2trBOza8nKN3oYFgZ4/%D0%BF%D0%BE%D1%80%D1%82%D0%B0%D0%BB-%D0%B8%D1%82%D0%BE%D0%B3-desktop-(Copy)?type=design&node-id=0%3A1&mode=design&t=ZG7sz4Rvv6yIWMX0-1)
+  - [Mobile](https://www.figma.com/file/UNvCHLrNTHKtIZM3UbPIz8/%D0%BF%D0%BE%D1%80%D1%82%D0%B0%D0%BB-%D0%B8%D1%82%D0%BE%D0%B3-mobile-(Copy)?type=design&node-id=0%3A1&mode=design&t=Hh1xVI2R1xQHlO8Q-1)
   - [Общее](https://www.figma.com/file/50NdduuB0N22oLTCcZNWRe/ТОН?type=design&mode=design&t=AlKEoI6EtEoBRkuO-0)
 
 ## Разработка
