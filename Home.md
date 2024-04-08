@@ -1,5 +1,3 @@
-# Cсылки
-
 ## Менеджмент
 
 - [Канбан доска](https://github.com/orgs/cen-vacancies/projects/1)
