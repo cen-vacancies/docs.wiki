@@ -19,7 +19,7 @@
 
 ## Разработка
 
-- [Бэкенд](https://github.com/cen-vacancies/backend/tree/issue/13)
+- [Бэкенд](https://github.com/cen-vacancies/backend)
 - [Фронтенд](https://github.com/cen-vacancies/frontend)
 
 ## Общее хранилище
