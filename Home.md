@@ -20,7 +20,9 @@
 ## Разработка
 
 - [Бэкенд](https://github.com/cen-vacancies/backend)
+  - [Стенд](https://cen.telegrafo.ru/swaggerui)
 - [Фронтенд](https://github.com/cen-vacancies/frontend)
+  - [Стенд](https://cen-vacancies.vercel.app/)
 
 ## Общее хранилище
 
