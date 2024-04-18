@@ -5,9 +5,9 @@
 
 ## Аналитика
 
-- [Бизнес-аналитика](Аналитика.md)
+- [Бизнес-аналитика](Аналитика)
 - [Вайрфреймы](https://www.figma.com/file/jDiDrdlPcBejYE4KX6rZca/%D0%A2%D0%9E%D0%9D%3A-%D0%B2%D0%B0%D0%BA%D0%B0%D0%BD%D1%81%D0%B8%D0%B8-wireframes?type=design&node-id=0%3A1&mode=design&t=PZHZmEozso1Qj0Yp-1)
-- [Схема базы данных](Схема-базы-данных.md)
+- [Схема базы данных](Схема-базы-данных)
 
 ## Дизайн
 
