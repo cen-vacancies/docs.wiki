@@ -1,6 +1,6 @@
 ## Результат
 
-Тестовый стед сайта: [cen-vacancies.vercel.app](https://cen-vacancies.vercel.app/)
+Тестовый стенд сайта: [cen-vacancies.vercel.app](https://cen-vacancies.vercel.app/)
 
 Пользователи:
 |      Роль     |        Логин        | Пароль             |
