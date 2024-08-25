@@ -1,3 +1,14 @@
+## Результат
+
+Сайт: [cen-vacancies.vercel.app](https://cen-vacancies.vercel.app/)
+
+Пользователи:
+|      Роль     |        Логин        | Пароль             |
+|:-------------:|:-------------------:|--------------------|
+| Работодатель  | info@socic.ru       | password-from-seed |
+| Соискатель    | 7dcsntt@example.org | password-from-seed |
+| Администратор | admin@vacancies.ru  | password-from-seed |
+
 ## Менеджмент
 
 - [Канбан доска](https://github.com/orgs/cen-vacancies/projects/1)
